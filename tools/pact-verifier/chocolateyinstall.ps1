@@ -1,10 +1,10 @@
 $ErrorActionPreference = 'Stop'
 
 $packageName = 'pact-verifier'
-$url64 = 'https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.1/pact-verifier-windows-x86_64.exe.gz#/pact-verifier.exe.gz'
-$urlARM64 = 'https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.1/pact-verifier-windows-aarch64.exe.gz#/pact-verifier.exe.gz'
-$checksum64 = 'ec3e7125e13b3170d9cbda6619c79326584dfe84dc06f32cd2e1eaff4da00046'
-$checksumARM64 = '6417a826d955ee4eb560bdb5f3b81d101f86eaaec4e4b940bd2f63ec529b03c1'
+$url64 = 'https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.2/pact-verifier-windows-x86_64.exe.gz#/pact-verifier.exe.gz'
+$urlARM64 = 'https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.2/pact-verifier-windows-aarch64.exe.gz#/pact-verifier.exe.gz'
+$checksum64 = '2b52ce63dea334130954c6c4178c2a44de10315f1033bf892ab4b783cc041947'
+$checksumARM64 = '53bd7908c69045f1f4efa46f5c74371e585993cf38f7e5a39ac08a39f772acab'
 
 # Determine architecture
 $is64bit = [System.Environment]::Is64BitOperatingSystem

@@ -1,10 +1,10 @@
 $ErrorActionPreference = 'Stop'
 
 $packageName = 'pact'
-$url64 = 'https://github.com/pact-foundation/pact-cli/releases/download/v1.0.0/pact-x86_64-pc-windows-msvc.zip'
-$urlARM64 = 'https://github.com/pact-foundation/pact-cli/releases/download/v1.0.0/pact-x86_64-pc-windows-msvc.zip'
-$checksum64 = 'a3706ffa33769cb77e4b8b7c37e656b17f2e212ced220eb8cf80c28a9f99ab42'
-$checksumARM64 = 'a3706ffa33769cb77e4b8b7c37e656b17f2e212ced220eb8cf80c28a9f99ab42'
+$url64 = 'https://github.com/pact-foundation/pact-cli/releases/download/v1.0.1/pact-x86_64-pc-windows-msvc.zip'
+$urlARM64 = 'https://github.com/pact-foundation/pact-cli/releases/download/v1.0.1/pact-x86_64-pc-windows-msvc.zip'
+$checksum64 = '6bd754bf3c6f9cd8d7a8c08407529967c9ce90a2024b70b4ca83239ff87e24ae'
+$checksumARM64 = '6bd754bf3c6f9cd8d7a8c08407529967c9ce90a2024b70b4ca83239ff87e24ae'
 
 
 # Determine architecture (ARM64 detection is unsuppported by Choco)
